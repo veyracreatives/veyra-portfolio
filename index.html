@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Veyra Creatives & Digital Lab portfolio: branding, social media, films, print and websites.">
+<link rel="icon" href="assets/logo-noir.png">
+<title>Veyra Portfolio</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Hanken+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a lab notebook. Each body of work is one "experiment" band; Noir, Graphite and Pearl bands alternate the way the brand ratio asks (Noir 60 / Pearl 25 / Graphite 10 / Gold 5). Single committed look, both host themes. */
+:root{
+  --noir:#0B0B0C; --graphite:#1F1F22; --pearl:#F6F3ED; --mist:#D8D2C6;
+  --gold:#C9A35A; --deepgold:#8A6A2F; --goldlight:#E9D29C;
+  --ink-soft:#A8A296; --ink-dim:#6E6A62;
+  --serif:"DM Serif Display",Georgia,"Times New Roman",serif;
+  --sans:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  --wrap:1180px;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--noir);color:var(--pearl);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img,video{max-width:100%;display:block}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.band{padding-block:clamp(64px,9vw,120px)}
+.noir{background:var(--noir);color:var(--pearl)}
+.graphite{background:var(--graphite);color:var(--pearl)}
+.pearl{background:var(--pearl);color:var(--noir)}
+.mono{font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+.gold{color:var(--gold)}
+.pearl .gold{color:var(--deepgold)}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
+h1 em,h2 em,h3 em{font-style:italic;color:var(--gold)}
+.pearl h1 em,.pearl h2 em,.pearl h3 em{color:var(--deepgold)}
+p{margin:0}
+.lede{font-size:clamp(17px,1.6vw,19px);max-width:60ch;color:var(--ink-soft)}
+.pearl .lede{color:#4a463f}
+.muted{color:var(--ink-soft)}
+.pearl .muted{color:#5d584f}
+
+/* top bar */
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--noir)}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:rgba(11,11,12,.88);backdrop-filter:blur(10px);border-bottom:1px solid rgba(201,163,90,.18)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:60px}
+.top img{height:26px;width:auto}
+.top nav{display:flex;gap:22px}
+.top nav a{text-decoration:none;color:var(--ink-soft);font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase}
+.top nav a:hover{color:var(--gold)}
+@media (max-width:640px){.top nav{display:none}}
+
+/* hero */
+.hero{padding-block:clamp(56px,8vw,110px) clamp(56px,7vw,90px);position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(32px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(46px,7.4vw,104px);letter-spacing:-.01em}
+.hero .stack{display:grid;gap:28px;min-width:0}
+.hero .meta{display:flex;flex-wrap:wrap;gap:10px 28px}
+.hero .frame{border:1px solid rgba(201,163,90,.35);padding:10px;position:relative}
+.hero .frame::after{content:"FIG. 01 — LOGO INTRO, 7 S";position:absolute;left:10px;bottom:-26px;font-family:var(--mono);font-size:10px;letter-spacing:.16em;color:var(--ink-dim)}
+.spine{font-family:var(--serif);font-size:clamp(20px,2.2vw,26px);color:var(--pearl)}
+.spine em{color:var(--gold)}
+@media (max-width:860px){.hero .wrap{grid-template-columns:1fr}.hero .frame{max-width:440px}}
+
+/* index */
+.index{border-top:1px solid rgba(201,163,90,.22)}
+.index ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr)}
+.index li{border-right:1px solid rgba(201,163,90,.14);border-bottom:1px solid rgba(201,163,90,.14)}
+.index a{display:grid;gap:6px;padding:20px 18px;text-decoration:none;height:100%}
+.index a:hover{background:var(--graphite)}
+.index .t{font-family:var(--serif);font-size:21px}
+@media (max-width:860px){.index ol{grid-template-columns:repeat(2,1fr)}}
+
+/* section head */
+.head{display:grid;grid-template-columns:200px 1fr;gap:24px 48px;margin-bottom:clamp(36px,5vw,60px)}
+.head .lab{padding-top:10px;border-top:1px solid currentColor;opacity:.9}
+.head h2{font-size:clamp(36px,5vw,64px);margin-bottom:18px}
+@media (max-width:760px){.head{grid-template-columns:1fr}}
+
+/* identity */
+.id-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:28px}
+.logo-card{background:#fff;border:1px solid var(--mist);display:grid;place-items:center;padding:clamp(40px,6vw,80px);min-height:300px}
+.logo-card img{width:min(420px,100%)}
+.swatches{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.sw{border:1px solid rgba(11,11,12,.1);display:flex;flex-direction:column;justify-content:flex-end;min-height:132px;padding:12px;font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;line-height:1.5}
+.sw b{font-family:var(--sans);font-weight:600;font-size:13px;letter-spacing:0;display:block;margin-bottom:2px}
+.type-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}
+.type-row div{border-top:1px solid var(--noir);padding-top:12px}
+.type-row .big{font-size:34px;line-height:1.1;margin-bottom:6px}
+@media (max-width:860px){.id-grid{grid-template-columns:1fr}}
+@media (max-width:480px){.swatches,.type-row{grid-template-columns:repeat(2,1fr)}}
+
+/* carousel rail */
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:clamp(220px,26vw,300px);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:16px;scrollbar-color:var(--deepgold) transparent}
+.rail figure{margin:0;scroll-snap-align:start}
+.rail img{width:100%;aspect-ratio:4/5;object-fit:cover;border:1px solid rgba(246,243,237,.08)}
+figcaption{font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);padding-top:10px;line-height:1.5}
+.pearl figcaption{color:#5d584f}
+.sub{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin:56px 0 20px;border-top:1px solid rgba(201,163,90,.25);padding-top:18px}
+.sub h3{font-size:clamp(24px,2.6vw,32px)}
+.quad{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.quad img{width:100%;aspect-ratio:4/5;object-fit:cover}
+@media (max-width:760px){.quad{grid-template-columns:repeat(2,1fr)}}
+.wide{width:100%;border:1px solid rgba(246,243,237,.08)}
+
+/* film */
+.films{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.film{display:grid;gap:12px;align-content:start;min-width:0}
+.film video{width:100%;aspect-ratio:9/16;object-fit:cover;background:var(--graphite);border:1px solid rgba(201,163,90,.22)}
+.film h3{font-size:24px}
+.film p{font-size:14.5px;color:var(--ink-soft)}
+.tag{display:inline-block;font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;border:1px solid rgba(201,163,90,.45);color:var(--gold);padding:3px 8px;justify-self:start}
+@media (max-width:960px){.films{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:440px){.films{grid-template-columns:1fr}.film video{max-width:340px}}
+
+/* festive */
+.fest{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.fest video{width:100%;aspect-ratio:9/16;object-fit:cover;background:var(--noir)}
+@media (max-width:760px){.fest{grid-template-columns:repeat(2,1fr)}}
+
+/* print */
+.print-grid{display:grid;grid-template-columns:2fr 1fr;gap:24px;align-items:start}
+.print-grid img{width:100%;box-shadow:0 1px 0 var(--mist),0 24px 50px -30px rgba(11,11,12,.45)}
+.print-grid figure{margin:0}
+@media (max-width:760px){.print-grid{grid-template-columns:1fr}.print-grid .lh{max-width:360px}}
+
+/* presence */
+.gbp{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.gbp img{width:100%;aspect-ratio:1;object-fit:cover}
+@media (max-width:760px){.gbp{grid-template-columns:repeat(3,1fr)}}
+.headers{display:grid;gap:12px}
+
+/* client */
+.client{display:grid;grid-template-columns:1fr 1.3fr;gap:clamp(28px,5vw,64px);align-items:center}
+.client .facts{display:grid;gap:0;margin-top:26px;border-top:1px solid rgba(201,163,90,.25)}
+.client .facts div{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:12px 0;border-bottom:1px solid rgba(201,163,90,.15);font-size:15px}
+@media (max-width:860px){.client{grid-template-columns:1fr}}
+
+/* services */
+.svc{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--noir)}
+.svc div{padding:26px 22px 30px 0;border-bottom:1px solid rgba(11,11,12,.15);display:grid;gap:10px;align-content:start}
+.svc div:not(:nth-child(3n)){border-right:1px solid rgba(11,11,12,.15)}
+.svc div:not(:nth-child(3n+1)){padding-left:22px}
+.svc h3{font-size:clamp(26px,2.6vw,32px)}
+.svc p{font-size:15px;color:#4a463f;max-width:36ch}
+@media (max-width:760px){.svc{grid-template-columns:1fr}.svc div{border-right:0!important;padding-left:0!important}}
+
+/* founders */
+.founders{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.founder{border:1px solid rgba(201,163,90,.28);padding:clamp(24px,4vw,40px);display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:center}
+.medal{width:84px;height:84px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;font-family:var(--serif);font-style:italic;font-size:42px;color:var(--gold);background:radial-gradient(circle at 35% 30%,rgba(233,210,156,.16),transparent 60%)}
+.founder h3{font-size:30px;margin-bottom:6px}
+@media (max-width:760px){.founders{grid-template-columns:1fr}}
+
+/* contact */
+.contact{text-align:left}
+.contact h2{font-size:clamp(44px,7vw,92px);margin:18px 0 26px}
+.cta{display:inline-flex;align-items:center;gap:12px;background:linear-gradient(100deg,#A9843F,#E9D29C 45%,#C9A35A 70%,#F3E3B8);color:var(--noir);text-decoration:none;font-weight:600;padding:16px 26px;font-size:16px}
+.clist{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:56px;border-top:1px solid rgba(201,163,90,.25)}
+.clist div{padding:18px 16px 18px 0;display:grid;gap:6px;min-width:0}
+.clist .v{font-family:var(--serif);font-size:21px;overflow-wrap:anywhere}
+@media (max-width:860px){.clist{grid-template-columns:repeat(2,1fr)}}
+footer{border-top:1px solid rgba(201,163,90,.2);padding-block:28px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+.spark{display:inline-block;width:.62em;height:.62em;background:var(--gold);clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%);vertical-align:.05em}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+
+<header class="top">
+  <div class="wrap">
+    <a href="#top" aria-label="Veyra home"><img src="assets/logo-pearl.png" alt="Véyra"></a>
+    <nav aria-label="Sections">
+      <a href="#work">Work</a><a href="#services">Services</a><a href="#studio">Studio</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero noir">
+  <div class="wrap">
+    <div class="stack">
+      <p class="mono gold">Veyra Creatives &amp; Digital Lab · Portfolio 2026</p>
+      <h1>Brands, built like <em>experiments.</em></h1>
+      <p class="spine">Marketing is a science. Branding is an <em>art.</em> We practice both.</p>
+      <p class="lede">A two-partner studio run by Rutvi Karad and Dibesh Dinesan. Social media and Meta ads, websites, logo and branding, content and influencer marketing for local businesses across Navi Mumbai and Thane.</p>
+      <div class="meta mono muted"><span>veyracreatives.com</span><span>@veyracdl_25</span></div>
+    </div>
+    <div class="frame">
+      <video src="assets/logo-intro.mp4" poster="assets/logo-end.jpg" autoplay muted loop playsinline aria-label="Veyra logo intro animation"></video>
+    </div>
+  </div>
+</section>
+
+<nav class="index noir" id="work" aria-label="Work index">
+  <div class="wrap">
+    <ol>
+      <li><a href="#identity"><span class="mono gold">Exp. 01</span><span class="t">Identity</span></a></li>
+      <li><a href="#social"><span class="mono gold">Exp. 02</span><span class="t">Social content</span></a></li>
+      <li><a href="#film"><span class="mono gold">Exp. 03</span><span class="t">Film &amp; reels</span></a></li>
+      <li><a href="#festive"><span class="mono gold">Exp. 04</span><span class="t">Festive stories</span></a></li>
+      <li><a href="#print"><span class="mono gold">Exp. 05</span><span class="t">Print &amp; stationery</span></a></li>
+      <li><a href="#presence"><span class="mono gold">Exp. 06</span><span class="t">Online presence</span></a></li>
+      <li><a href="#client"><span class="mono gold">Exp. 07</span><span class="t">Client: Parke</span></a></li>
+      <li><a href="#services"><span class="mono gold">Index</span><span class="t">What we do</span></a></li>
+    </ol>
+  </div>
+</nav>
+
+<!-- 01 IDENTITY -->
+<section class="band pearl" id="identity">
+  <div class="wrap">
+    <div class="head">
+      <p class="mono lab gold">Exp. 01 · Identity</p>
+      <div>
+        <h2>One year in, we rebuilt <em>our own</em> brand.</h2>
+        <p class="lede">Edition 02 of the Veyra brand book. We dropped the lavender and pastels for a quieter, more premium system: noir, pearl and champagne gold, one serif, one sans, one mono. Every piece on this page is built from it.</p>
+      </div>
+    </div>
+    <div class="id-grid">
+      <div class="logo-card"><img src="assets/logo-noir.png" alt="Véyra wordmark with gold sparkle"></div>
+      <div>
+        <div class="swatches">
+          <div class="sw" style="background:#0B0B0C;color:#F6F3ED"><b>Noir</b>#0B0B0C<br>C60 M50 Y40 K100</div>
+          <div class="sw" style="background:#1F1F22;color:#F6F3ED"><b>Graphite</b>#1F1F22<br>C70 M65 Y60 K75</div>
+          <div class="sw" style="background:#F6F3ED;color:#0B0B0C"><b>Pearl</b>#F6F3ED<br>C2 M3 Y7 K0</div>
+          <div class="sw" style="background:linear-gradient(135deg,#A9843F,#E9D29C 45%,#C9A35A 70%,#F3E3B8);color:#0B0B0C"><b>Champagne</b>#C9A35A<br>Pantone 871 C</div>
+          <div class="sw" style="background:#8A6A2F;color:#F6F3ED"><b>Deep Gold</b>#8A6A2F<br>Accent on light</div>
+          <div class="sw" style="background:#D8D2C6;color:#0B0B0C"><b>Mist</b>#D8D2C6<br>C14 M14 Y20 K0</div>
+        </div>
+        <div class="type-row">
+          <div><p class="big" style="font-family:var(--serif)">Aa <em style="color:var(--deepgold)">Aa</em></p><p class="mono">DM Serif Display</p></div>
+          <div><p class="big" style="font-family:var(--sans);font-weight:500">Aa</p><p class="mono">Hanken Grotesk</p></div>
+          <div><p class="big" style="font-family:var(--mono);font-size:28px">EXP.</p><p class="mono">IBM Plex Mono</p></div>
+        </div>
+      </div>
+    </div>
+    <p class="muted" style="margin-top:26px;font-size:14.5px">Also in the kit: vector logo pack in RGB and CMYK, a 7-second comet logo intro with its own soundtrack (top of this page), and a full brand book.</p>
+  </div>
+</section>
+
+<!-- 02 SOCIAL -->
+<section class="band graphite" id="social">
+  <div class="wrap">
+    <div class="head">
+      <p class="mono lab gold">Exp. 02 · Social content</p>
+      <div>
+        <h2>Ten carousels. <em>Ten</em> different covers.</h2>
+        <p class="lede">A 10-part Instagram series on what makes a brand look premium. Each deck teaches one idea, and no two covers share a layout. Swipe the rail.</p>
+      </div>
+    </div>
+    <div class="rail" tabindex="0" aria-label="Carousel covers, scroll sideways">
+      <figure><img src="assets/car01.jpg" alt="Your Instagram looks cheap." loading="lazy"><figcaption>01 · Your Instagram looks cheap</figcaption></figure>
+      <figure><img src="assets/car02.jpg" alt="Meta Ads aren't expensive. Bad creative is." loading="lazy"><figcaption>02 · Meta ads creative</figcaption></figure>
+      <figure><img src="assets/car03.jpg" alt="Your website has 3 seconds." loading="lazy"><figcaption>03 · Website in 3 seconds</figcaption></figure>
+      <figure><img src="assets/car04.jpg" alt="Your logo isn't your brand." loading="lazy"><figcaption>04 · Logo isn't brand</figcaption></figure>
+      <figure><img src="assets/car05.jpg" alt="Followers don't sell. Trust does." loading="lazy"><figcaption>05 · Influencer trust filter</figcaption></figure>
+      <figure><img src="assets/car06.jpg" alt="Steal our content system." loading="lazy"><figcaption>06 · Content system</figcaption></figure>
+      <figure><img src="assets/car07.jpg" alt="3.4x return on ad spend lab report" loading="lazy"><figcaption>07 · Lab report</figcaption></figure>
+      <figure><img src="assets/car08.jpg" alt="Cheap design is the most expensive thing you'll ever buy." loading="lazy"><figcaption>08 · Point of view</figcaption></figure>
+      <figure><img src="assets/car09.jpg" alt="Why some Diwali campaigns feel premium." loading="lazy"><figcaption>09 · Festive edition</figcaption></figure>
+      <figure><img src="assets/car10.jpg" alt="The Veyra manifesto" loading="lazy"><figcaption>10 · Manifesto</figcaption></figure>
+    </div>
+
+    <div class="sub"><h3>The reveal post</h3><p class="mono muted">4 slides · "One year of Veyra. A new look for the next one."</p></div>
+    <div class="quad">
+      <img src="assets/post01-1.jpg" alt="Reveal post slide 1" loading="lazy">
+      <img src="assets/post01-2.jpg" alt="Reveal post slide 2" loading="lazy">
+      <img src="assets/post01-3.jpg" alt="Reveal post slide 3" loading="lazy">
+      <img src="assets/post01-4.jpg" alt="Reveal post slide 4" loading="lazy">
+    </div>
+
+    <div class="sub"><h3>Highlight covers</h3><p class="mono muted">11 covers · noir and pearl sets</p></div>
+    <img class="wide" src="assets/highlights.jpg" alt="Instagram highlight covers" loading="lazy">
+  </div>
+</section>
+
+<!-- 03 FILM -->
+<section class="band noir" id="film">
+  <div class="wrap">
+    <div class="head">
+      <p class="mono lab gold">Exp. 03 · Film &amp; reels</p>
+      <div>
+        <h2>Stories first. <em>Logo</em> last.</h2>
+        <p class="lede">Vertical films written, voiced, scored and edited in-house. Each one is built around one idea, and none of them ends on a hard sell. Tap to play with sound.</p>
+      </div>
+    </div>
+    <div class="films">
+      <div class="film">
+        <video src="assets/film-chai.mp4" poster="assets/film-chai.jpg" controls preload="none" playsinline aria-label="Same Chai ad"></video>
+        <span class="tag">Spec ad · 41 s</span>
+        <h3>Same Chai</h3>
+        <p>A chai stall gets a new sign, a slow-motion pour and one food creator's visit, and the queue follows. A dramatised story shot with AI video, cut in English and Hindi.</p>
+      </div>
+      <div class="film">
+        <video src="assets/film-memory.mp4" poster="assets/film-memory.jpg" controls preload="none" playsinline aria-label="The Memory Test reel"></video>
+        <span class="tag">Reel · 30 s</span>
+        <h3>The Memory Test</h3>
+        <p>Sixteen brands flash past. You remember one. A quiz that makes the case for branding without saying the word until the end.</p>
+      </div>
+      <div class="film">
+        <video src="assets/film-invisible.mp4" poster="assets/film-invisible.jpg" controls preload="none" playsinline aria-label="Invisible reel"></video>
+        <span class="tag">Brand film · 53 s</span>
+        <h3>Invisible</h3>
+        <p>"You've seen 300 brands today. Name one." A grey feed, a brand pulled into the lab, and five experiments that make it stop the scroll.</p>
+      </div>
+      <div class="film">
+        <video src="assets/film-problem.mp4" poster="assets/film-problem.jpg" controls preload="none" playsinline aria-label="Problem to solution reel"></video>
+        <span class="tag">Reel · 38 s</span>
+        <h3>Problem → Solution</h3>
+        <p>Kinetic type cut to the voice and the beat, mixed with AI-generated motion shots, ending on the full comet logo intro.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 FESTIVE -->
+<section class="band graphite" id="festive">
+  <div class="wrap">
+    <div class="head">
+      <p class="mono lab gold">Exp. 04 · Festive stories</p>
+      <div>
+        <h2>Four festivals. Four <em>different</em> looks.</h2>
+        <p class="lede">Animated 9:16 stories for Dhanteras, Diwali, Bhai Dooj and Gujarati New Year 2026. A spinning gold coin, a diya that lights its own rangoli, two arches tied by a thread, and a sun rising on Samvat 2083.</p>
+      </div>
+    </div>
+    <div class="fest">
+      <figure style="margin:0"><video src="assets/fest-dhanteras.mp4" poster="assets/fest-dhanteras.jpg" autoplay muted loop playsinline aria-label="Dhanteras story"></video><figcaption>Festive edit 01 · Dhanteras</figcaption></figure>
+      <figure style="margin:0"><video src="assets/fest-diwali.mp4" poster="assets/fest-diwali.jpg" autoplay muted loop playsinline aria-label="Diwali story"></video><figcaption>Festive edit 02 · Diwali</figcaption></figure>
+      <figure style="margin:0"><video src="assets/fest-bhaidooj.mp4" poster="assets/fest-bhaidooj.jpg" autoplay muted loop playsinline aria-label="Bhai Dooj story"></video><figcaption>Festive edit 03 · Bhai Dooj</figcaption></figure>
+      <figure style="margin:0"><video src="assets/fest-newyear.mp4" poster="assets/fest-newyear.jpg" autoplay muted loop playsinline aria-label="Gujarati New Year story"></video><figcaption>Festive edit 04 · Bestu Varas</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 05 PRINT -->
+<section class="band pearl" id="print">
+  <div class="wrap">
+    <div class="head">
+      <p class="mono lab gold">Exp. 05 · Print &amp; stationery</p>
+      <div>
+        <h2>From a 6 × 3 ft board to an <em>A4</em> letterhead.</h2>
+        <p class="lede">The outdoor office board carries the name in Marathi as well as English, so the neighbourhood can read it. Print files are vector, outlined and CMYK, with crop marks.</p>
+      </div>
+    </div>
+    <div class="print-grid">
+      <figure><img src="assets/banner-outdoor.jpg" alt="Veyra outdoor office banner, 6 by 3 feet, with Marathi name" loading="lazy"><figcaption>Outdoor office board · 6 × 3 ft · CMYK</figcaption></figure>
+      <figure class="lh"><img src="assets/letterhead.jpg" alt="Veyra A4 letterhead sample page" loading="lazy"><figcaption>A4 letterhead · PDF + Word template</figcaption></figure>
+    </div>
+    <figure style="margin:24px 0 0"><img src="assets/banner-premium.jpg" alt="Veyra premium dark banner, 6 by 3 feet" loading="lazy" style="width:100%"><figcaption>Indoor banner · noir edition · 6 × 3 ft</figcaption></figure>
+  </div>
+</section>
+
+<!-- 06 PRESENCE -->
+<section class="band noir" id="presence">
+  <div class="wrap">
+    <div class="head">
+      <p class="mono lab gold">Exp. 06 · Online presence</p>
+      <div>
+        <h2>Every place people <em>find</em> you, on brand.</h2>
+        <p class="lede">A five-photo set for Google Business Profile, and matching covers for LinkedIn, Facebook and X, each laid out around that platform's own crop.</p>
+      </div>
+    </div>
+    <div class="gbp">
+      <img src="assets/gbp-01.jpg" alt="Google Business photo: Marketing is a science, branding is an art" loading="lazy">
+      <img src="assets/gbp-02.jpg" alt="Google Business photo: services" loading="lazy">
+      <img src="assets/gbp-03.jpg" alt="Google Business photo: results" loading="lazy">
+      <img src="assets/gbp-04.jpg" alt="Google Business photo: founders" loading="lazy">
+      <img src="assets/gbp-05.jpg" alt="Google Business photo: free brand audit" loading="lazy">
+    </div>
+    <p class="mono muted" style="margin:12px 0 0">Google Business Profile · 5 photos · 1800 × 1800</p>
+    <div class="sub"><h3>Social covers</h3><p class="mono muted">LinkedIn · Facebook · X</p></div>
+    <div class="headers">
+      <img class="wide" src="assets/li-noir.jpg" alt="LinkedIn cover, noir" loading="lazy">
+      <img class="wide" src="assets/fb-pearl.jpg" alt="Facebook cover, pearl" loading="lazy">
+      <img class="wide" src="assets/x-noir.jpg" alt="X header, noir" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- 07 CLIENT -->
+<section class="band graphite" id="client">
+  <div class="wrap client">
+    <div>
+      <p class="mono gold">Exp. 07 · Client</p>
+      <h2 style="font-size:clamp(36px,5vw,60px);margin:16px 0 18px">Parke</h2>
+      <p class="lede">Parke is a parking pre-booking app, used mostly in Kochi. We run Parke's Meta ads, and designed the 720 × 390 banner that promotes Veyra inside the Parke app. It went live in November 2026.</p>
+      <div class="facts">
+        <div><span class="mono gold">Work</span><span>Meta ads management, in-app banner design</span></div>
+        <div><span class="mono gold">Market</span><span>Kochi, Kerala</span></div>
+        <div><span class="mono gold">Format</span><span>720 × 390 in-app banner, tuned for the app's crop and rounded corners</span></div>
+      </div>
+    </div>
+    <figure style="margin:0">
+      <img src="assets/parke-final.jpg" alt="Veyra service menu banner shown in the Parke app" loading="lazy" style="width:100%;border-radius:22px">
+      <figcaption>Live banner · Service menu</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="band pearl" id="services">
+  <div class="wrap">
+    <div class="head">
+      <p class="mono lab gold">Index · What we do</p>
+      <div>
+        <h2>Six things, done <em>properly.</em></h2>
+      </div>
+    </div>
+    <div class="svc">
+      <div><p class="mono gold">01</p><h3>Social &amp; Meta ads</h3><p>Instagram and Facebook content, plus Meta ad campaigns tested on creative before more budget goes in.</p></div>
+      <div><p class="mono gold">02</p><h3>Websites</h3><p>Fast, clear sites that tell a visitor who you are and what to do next.</p></div>
+      <div><p class="mono gold">03</p><h3>Logo &amp; branding</h3><p>Logos, colour, type and the rules that keep them consistent everywhere.</p></div>
+      <div><p class="mono gold">04</p><h3>Content studio</h3><p>Carousels, reels, festive creatives and brand films, written and edited in-house.</p></div>
+      <div><p class="mono gold">05</p><h3>Influencer marketing</h3><p>Creators picked for trust with the right audience, not follower count.</p></div>
+      <div><p class="mono gold">06</p><h3>TV &amp; OTT</h3><p>Campaigns on TV channels and OTT platforms through a media partner, from ₹10 lakh.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- STUDIO -->
+<section class="band noir" id="studio">
+  <div class="wrap">
+    <div class="head">
+      <p class="mono lab gold">The Lab · Studio</p>
+      <div>
+        <h2>Two partners. <em>Both</em> on your work.</h2>
+        <p class="lede">No account managers in between. The people you brief are the people who design, write and run it.</p>
+      </div>
+    </div>
+    <div class="founders">
+      <div class="founder"><div class="medal" aria-hidden="true">R</div><div><h3>Rutvi Karad</h3><p class="mono gold">Founder &amp; Creative Director</p></div></div>
+      <div class="founder"><div class="medal" aria-hidden="true">D</div><div><h3>Dibesh Dinesan</h3><p class="mono gold">Co-Founder &amp; Design Lead</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="band graphite contact" id="contact">
+  <div class="wrap">
+    <p class="mono gold"><span class="spark"></span>&nbsp; Next experiment</p>
+    <h2>Let's make yours the one they <em>remember.</em></h2>
+    <a class="cta" href="https://www.veyracreatives.com" target="_blank" rel="noopener">Book a free brand audit <span aria-hidden="true">→</span></a>
+    <div class="clist">
+      <div><span class="mono gold">Website</span><span class="v">veyracreatives.com</span></div>
+      <div><span class="mono gold">Instagram</span><span class="v"><a href="https://www.instagram.com/veyracdl_25/" target="_blank" rel="noopener" style="text-decoration:none">@veyracdl_25</a></span></div>
+      <div><span class="mono gold">Phone</span><span class="v">+91 73048 55967</span><span class="mono gold" style="margin-top:10px">Rutvi Karad</span><span class="v">+91 89282 46726</span></div>
+      <div><span class="mono gold">LinkedIn</span><span class="v"><a href="https://www.linkedin.com/company/veyracreativesanddigitallab/" target="_blank" rel="noopener" style="text-decoration:none">Veyra Creatives &amp; Digital Lab</a></span></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="noir">
+  <div class="wrap mono muted"><span>Veyra Creatives &amp; Digital Lab</span><span>From the Veyra Lab <span class="spark"></span></span></div>
+</footer>
+
+</body>
+</html>
